@@ -130,12 +130,8 @@ class Finder
         $packages = [];
 
         if (($utility = new FileUtility($this->vendorPath() . '/composer/installed.json'))->exists()) {
-            $content = $utility->content();
-
-            if (is_string($content)) {
-                $installed = json_decode($content, true);
-                $packages = $installed['packages'] ?? [];
-            }
+            $installed = json_decode($utility->content(), true);
+            $packages = $installed['packages'] ?? [];
         }
 
         return $this->cachedPackages = $packages;
@@ -209,11 +205,7 @@ class Finder
         $ignore = [];
 
         if (($utility = new FileUtility($this->basePath . '/composer.json'))->exists()) {
-            $content = $utility->content();
-
-            if (is_string($content)) {
-                $ignore = json_decode($content, true)['extra'][$forPackage]['avoid'] ?? [];
-            }
+            $ignore = json_decode($utility->content(), true)['extra'][$forPackage]['avoid'] ?? [];
         }
 
         return new BagUtility($ignore)->filter()->value();
