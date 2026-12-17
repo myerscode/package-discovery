@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/package-discovery-banner-dark.png">
+  <img alt="package-discovery" src="art/package-discovery-banner-light.png">
+</picture>
+
 # Package Discovery
 > A service to help easily find plugins for your services, using Composer metadata!
 
