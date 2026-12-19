@@ -3,9 +3,6 @@
   <img alt="package-discovery" src="art/package-discovery-banner-light.png">
 </picture>
 
-# Package Discovery
-> A service to help easily find plugins for your services, using Composer metadata!
-
 [![Latest Stable Version](https://poser.pugx.org/myerscode/package-discovery/v/stable)](https://packagist.org/packages/myerscode/package-discovery)
 [![Total Downloads](https://poser.pugx.org/myerscode/package-discovery/downloads)](https://packagist.org/packages/myerscode/package-discovery)
 [![PHP Version Require](http://poser.pugx.org/myerscode/package-discovery/require/php)](https://packagist.org/packages/myerscode/package-discovery)
