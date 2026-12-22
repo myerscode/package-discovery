@@ -13,7 +13,7 @@
 
 ## Requirements
 
-- PHP ^8.5
+- PHP ^8.6
 
 ## Install
 
