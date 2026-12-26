@@ -94,13 +94,7 @@ class Finder
      */
     public function has(string $packageName): bool
     {
-        foreach ($this->installedPackages() as $package) {
-            if ($package['name'] === $packageName) {
-                return true;
-            }
-        }
-
-        return false;
+        return array_any($this->installedPackages(), fn (array $package): bool => $package['name'] === $packageName);
     }
 
     /**
